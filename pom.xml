@@ -11,11 +11,11 @@
 	<description>Ratel Project</description>
 	
 	<properties>
-		<java.version.source>1.8</java.version.source>
-		<java.version.target>1.8</java.version.target>
+		<java.version.source>17</java.version.source>
+		<java.version.target>17</java.version.target>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<java.compiler.argument />
-		<spring-boot.version>2.0.5.RELEASE</spring-boot.version>
+		<spring-boot.version>2.7.18</spring-boot.version>
 		<ourbatis.version>1.0.7</ourbatis.version>
 		<ourbatis-spring-boot.version>1.0.7</ourbatis-spring-boot.version>
 		<java.test.compiler.argument>${java.compiler.argument}</java.test.compiler.argument>
@@ -23,8 +23,8 @@
 	
 	<parent>
         <groupId>org.springframework.boot</groupId>
-        <artifactId>spring-boot-starters</artifactId>
-        <version>2.0.5.RELEASE</version>
+        <artifactId>spring-boot-starter-parent</artifactId>
+        <version>2.7.18</version>
     </parent>
 	
 	<dependencies>
@@ -59,14 +59,12 @@
 				<plugin>
 					<groupId>org.apache.maven.plugins</groupId>
 					<artifactId>maven-compiler-plugin</artifactId>
-					<version>3.1</version>
+					<version>3.16.0</version>
 					<configuration>
-						<source>${java.version.source}</source>
-						<target>${java.version.target}</target>
 						<compilerArgument>${java.compiler.argument}</compilerArgument>
-						<testSource>${java.specification.version}</testSource>
-						<testTarget>${java.specification.version}</testTarget>
 						<testCompilerArgument>${java.test.compiler.argument}</testCompilerArgument>
+						<release>${java.version.source}</release>
+						<testRelease>${java.specification.version}</testRelease>
 					</configuration>
 				</plugin>
 			</plugins>
