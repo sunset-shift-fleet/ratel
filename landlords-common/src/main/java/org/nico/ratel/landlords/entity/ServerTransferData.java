@@ -159,8 +159,8 @@ public final class ServerTransferData {
 		 */
 		public java.lang.String getCode() {
 			java.lang.Object ref = code_;
-			if (ref instanceof java.lang.String) {
-				return (java.lang.String) ref;
+			if (ref instanceof java.lang.String string) {
+				return string;
 			} else {
 				com.google.protobuf.ByteString bs =
 						(com.google.protobuf.ByteString) ref;
@@ -176,10 +176,10 @@ public final class ServerTransferData {
 		public com.google.protobuf.ByteString
 		getCodeBytes() {
 			java.lang.Object ref = code_;
-			if (ref instanceof java.lang.String) {
+			if (ref instanceof java.lang.String string) {
 				com.google.protobuf.ByteString b =
 						com.google.protobuf.ByteString.copyFromUtf8(
-								(java.lang.String) ref);
+								string);
 				code_ = b;
 				return b;
 			} else {
@@ -195,8 +195,8 @@ public final class ServerTransferData {
 		 */
 		public java.lang.String getData() {
 			java.lang.Object ref = data_;
-			if (ref instanceof java.lang.String) {
-				return (java.lang.String) ref;
+			if (ref instanceof java.lang.String string) {
+				return string;
 			} else {
 				com.google.protobuf.ByteString bs =
 						(com.google.protobuf.ByteString) ref;
@@ -212,10 +212,10 @@ public final class ServerTransferData {
 		public com.google.protobuf.ByteString
 		getDataBytes() {
 			java.lang.Object ref = data_;
-			if (ref instanceof java.lang.String) {
+			if (ref instanceof java.lang.String string) {
 				com.google.protobuf.ByteString b =
 						com.google.protobuf.ByteString.copyFromUtf8(
-								(java.lang.String) ref);
+								string);
 				data_ = b;
 				return b;
 			} else {
@@ -231,8 +231,8 @@ public final class ServerTransferData {
 		 */
 		public java.lang.String getInfo() {
 			java.lang.Object ref = info_;
-			if (ref instanceof java.lang.String) {
-				return (java.lang.String) ref;
+			if (ref instanceof java.lang.String string) {
+				return string;
 			} else {
 				com.google.protobuf.ByteString bs =
 						(com.google.protobuf.ByteString) ref;
@@ -248,10 +248,10 @@ public final class ServerTransferData {
 		public com.google.protobuf.ByteString
 		getInfoBytes() {
 			java.lang.Object ref = info_;
-			if (ref instanceof java.lang.String) {
+			if (ref instanceof java.lang.String string) {
 				com.google.protobuf.ByteString b =
 						com.google.protobuf.ByteString.copyFromUtf8(
-								(java.lang.String) ref);
+								string);
 				info_ = b;
 				return b;
 			} else {
@@ -571,8 +571,8 @@ public final class ServerTransferData {
 
 			@java.lang.Override
 			public Builder mergeFrom(com.google.protobuf.Message other) {
-				if (other instanceof org.nico.ratel.landlords.entity.ServerTransferData.ServerTransferDataProtoc) {
-					return mergeFrom((org.nico.ratel.landlords.entity.ServerTransferData.ServerTransferDataProtoc) other);
+				if (other instanceof org.nico.ratel.landlords.entity.ServerTransferData.ServerTransferDataProtoc protoc) {
+					return mergeFrom(protoc);
 				} else {
 					super.mergeFrom(other);
 					return this;
@@ -647,10 +647,10 @@ public final class ServerTransferData {
 			public com.google.protobuf.ByteString
 			getCodeBytes() {
 				java.lang.Object ref = code_;
-				if (ref instanceof String) {
+				if (ref instanceof java.lang.String string) {
 					com.google.protobuf.ByteString b =
 							com.google.protobuf.ByteString.copyFromUtf8(
-									(java.lang.String) ref);
+									string);
 					code_ = b;
 					return b;
 				} else {
@@ -721,10 +721,10 @@ public final class ServerTransferData {
 			public com.google.protobuf.ByteString
 			getDataBytes() {
 				java.lang.Object ref = data_;
-				if (ref instanceof String) {
+				if (ref instanceof java.lang.String string) {
 					com.google.protobuf.ByteString b =
 							com.google.protobuf.ByteString.copyFromUtf8(
-									(java.lang.String) ref);
+									string);
 					data_ = b;
 					return b;
 				} else {
@@ -795,10 +795,10 @@ public final class ServerTransferData {
 			public com.google.protobuf.ByteString
 			getInfoBytes() {
 				java.lang.Object ref = info_;
-				if (ref instanceof String) {
+				if (ref instanceof java.lang.String string) {
 					com.google.protobuf.ByteString b =
 							com.google.protobuf.ByteString.copyFromUtf8(
-									(java.lang.String) ref);
+									string);
 					info_ = b;
 					return b;
 				} else {
@@ -915,11 +915,18 @@ public final class ServerTransferData {
 
 	static {
 		java.lang.String[] descriptorData = {
-				"\n\036ServerTransferDataProtoc.proto\022\037org.ni" +
-						"co.ratel.landlords.entity\"D\n\030ServerTrans" +
-						"ferDataProtoc\022\014\n\004code\030\001 \001(\t\022\014\n\004data\030\002 \001(" +
-						"\t\022\014\n\004info\030\003 \001(\tB5\n\037org.nico.ratel.landlo" +
-						"rds.entityB\022ServerTransferDatab\006proto3"
+				"""
+				
+				ServerTransferDataProtoc.protoorg.ni\
+				co.ratel.landlords.entity"D
+				ServerTrans\
+				ferDataProtoc\f
+				code (\t\f
+				data (\
+				\t\f
+				info (\tB5
+				org.nico.ratel.landlo\
+				rds.entityBServerTransferDatabproto3"""
 		};
 		com.google.protobuf.Descriptors.FileDescriptor.InternalDescriptorAssigner assigner =
 				new com.google.protobuf.Descriptors.FileDescriptor.InternalDescriptorAssigner() {

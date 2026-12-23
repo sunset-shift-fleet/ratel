@@ -22,8 +22,7 @@ public class ProtobufTransferHandler extends ChannelInboundHandlerAdapter {
 	@Override
 	public void channelRead(ChannelHandlerContext ctx, Object msg) {
 
-		if (msg instanceof ClientTransferDataProtoc) {
-			ClientTransferDataProtoc clientTransferData = (ClientTransferDataProtoc) msg;
+		if (msg instanceof ClientTransferDataProtoc clientTransferData) {
 			if (!clientTransferData.getInfo().isEmpty()) {
 				SimplePrinter.printNotice(clientTransferData.getInfo());
 			}
@@ -42,8 +41,7 @@ public class ProtobufTransferHandler extends ChannelInboundHandlerAdapter {
 
 	@Override
 	public void userEventTriggered(ChannelHandlerContext ctx, Object evt) {
-		if (evt instanceof IdleStateEvent) {
-			IdleStateEvent event = (IdleStateEvent) evt;
+		if (evt instanceof IdleStateEvent event) {
 			if (event.state() == IdleState.WRITER_IDLE) {
 				ChannelUtils.pushToServer(ctx.channel(), ServerEventCode.CODE_CLIENT_HEAD_BEAT, "heartbeat");
 			}

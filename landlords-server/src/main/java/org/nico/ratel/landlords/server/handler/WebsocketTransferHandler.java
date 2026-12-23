@@ -48,8 +48,7 @@ public class WebsocketTransferHandler extends SimpleChannelInboundHandler<TextWe
 
     @Override
     public void userEventTriggered(ChannelHandlerContext ctx, Object evt) throws Exception {
-        if (evt instanceof IdleStateEvent) {
-            IdleStateEvent event = (IdleStateEvent) evt;
+        if (evt instanceof IdleStateEvent event) {
             if (event.state() == IdleState.READER_IDLE) {
                 try {
                     clientOfflineEvent(ctx.channel());
