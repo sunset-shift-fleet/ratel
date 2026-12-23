@@ -3,7 +3,6 @@ package org.nico.ratel.landlords.server.event;
 import java.util.ArrayList;
 import java.util.LinkedList;
 import java.util.List;
-import java.util.concurrent.ThreadLocalRandom;
 
 import org.nico.ratel.landlords.channel.ChannelUtils;
 import org.nico.ratel.landlords.entity.ClientSide;
@@ -35,7 +34,7 @@ public class ServerEventListener_CODE_GAME_STARTING implements ServerEventListen
 		room.setLandlordPokers(pokersList.get(3));
 
 		// Push information about the robber
-		int startGrabIndex = (int) (ThreadLocalRandom.current().nextDouble() * 3);
+		int startGrabIndex = (int) (Math.random() * 3);
 		ClientSide startGrabClient = roomClientList.get(startGrabIndex);
 		room.setCurrentSellClient(startGrabClient.getId());
 

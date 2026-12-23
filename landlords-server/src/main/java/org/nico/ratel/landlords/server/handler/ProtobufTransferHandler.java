@@ -46,7 +46,8 @@ public class ProtobufTransferHandler extends ChannelInboundHandlerAdapter {
 
 	@Override
 	public void channelRead(ChannelHandlerContext ctx, Object msg) throws Exception {
-		if (msg instanceof ServerTransferDataProtoc serverTransferData) {
+		if (msg instanceof ServerTransferDataProtoc) {
+			ServerTransferDataProtoc serverTransferData = (ServerTransferDataProtoc) msg;
 			ServerEventCode code = ServerEventCode.valueOf(serverTransferData.getCode());
 			if (code != ServerEventCode.CODE_CLIENT_HEAD_BEAT) {
 				ClientSide client = ServerContains.CLIENT_SIDE_MAP.get(getId(ctx.channel()));
@@ -58,7 +59,8 @@ public class ProtobufTransferHandler extends ChannelInboundHandlerAdapter {
 
 	@Override
 	public void userEventTriggered(ChannelHandlerContext ctx, Object evt) throws Exception {
-		if (evt instanceof IdleStateEvent event) {
+		if (evt instanceof IdleStateEvent) {
+			IdleStateEvent event = (IdleStateEvent) evt;
 			if (event.state() == IdleState.READER_IDLE) {
 				try {
 					clientOfflineEvent(ctx.channel());

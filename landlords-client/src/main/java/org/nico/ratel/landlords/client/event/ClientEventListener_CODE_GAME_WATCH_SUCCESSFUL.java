@@ -15,15 +15,13 @@ import java.util.Map;
 
 public class ClientEventListener_CODE_GAME_WATCH_SUCCESSFUL extends ClientEventListener {
 
-    private static final String WATCH_SUCCESSFUL_TIPS = """
-                                                                                                        \s
-                                                        +------------------------------------------------
-                                                        |You are already watching the game.     \s
-                                                        |Room owner: %s. Room current status: %s.
-                                                        +------------------------------------------------
-                                                        (Hint: enter [exit|e] to exit.)                 \s
-                                                                                                          \s\
-                                                        """;
+    private static final String WATCH_SUCCESSFUL_TIPS = "                                                 \n" +
+                                                        "+------------------------------------------------\n" +
+                                                        "|You are already watching the game.      \n"         +
+                                                        "|Room owner: %s. Room current status: %s.\n"         +
+                                                        "+------------------------------------------------\n" +
+                                                        "(Hint: enter [exit|e] to exit.)                  \n" +
+                                                        "                                                   ";
 
     @Override
     public void call(Channel channel, String data) {

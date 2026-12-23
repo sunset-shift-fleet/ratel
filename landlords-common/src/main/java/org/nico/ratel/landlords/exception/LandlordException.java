@@ -1,10 +1,7 @@
 package org.nico.ratel.landlords.exception;
 
-import java.io.Serial;
-
 public class LandlordException extends RuntimeException {
 
-	@Serial
 	private static final long serialVersionUID = -5643145833569293539L;
 
 	public LandlordException() {
