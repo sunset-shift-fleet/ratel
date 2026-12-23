@@ -15,7 +15,8 @@
 		<java.version.target>17</java.version.target>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<java.compiler.argument />
-		<spring-boot.version>2.0.5.RELEASE</spring-boot.version>
+		<spring-boot.version>2.7.18</spring-boot.version>
+		<netty.version>4.1.29.Final</netty.version>
 		<ourbatis.version>1.0.7</ourbatis.version>
 		<ourbatis-spring-boot.version>1.0.7</ourbatis-spring-boot.version>
 		<java.test.compiler.argument>${java.compiler.argument}</java.test.compiler.argument>
@@ -23,8 +24,8 @@
 	
 	<parent>
         <groupId>org.springframework.boot</groupId>
-        <artifactId>spring-boot-starters</artifactId>
-        <version>2.0.5.RELEASE</version>
+        <artifactId>spring-boot-starter-parent</artifactId>
+        <version>2.7.18</version>
     </parent>
 	
 	<dependencies>
