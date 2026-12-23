@@ -1,9 +1,9 @@
-FROM maven:3-eclipse-temurin-17
+FROM maven:3-jdk-8
 RUN git clone https://github.com/ainilili/ratel.git
 WORKDIR /ratel
 RUN mvn install package
 
-FROM eclipse-temurin:17-jre
+FROM eclipse-temurin:17-slim
 COPY --from=0  /ratel/landlords-client/target/*.jar /opt
 WORKDIR /opt
 ENTRYPOINT ["bash", "-c"]
